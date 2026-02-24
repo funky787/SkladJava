@@ -6,7 +6,7 @@ public class Order {
     private int qty;
     private String customerName;
     private OrderStatus status;
-    private String createdAt; // SQLite datetime('now') -> "YYYY-MM-DD HH:MM:SS"
+    private String createdAt; 
 
     public Order() {}
 
@@ -47,4 +47,5 @@ public class Order {
                 ", createdAt='" + createdAt + '\'' +
                 '}';
     }
+
 }
